@@ -1,3 +1,4 @@
 
 
-- [Установка](http://github.com/alexismaster/nirvana/wiki/Установка)
+- [Установка](/alexismaster/nirvana/wiki/Установка)
+- [Генератор кода](/alexismaster/nirvana/wiki/Кодогенератор)

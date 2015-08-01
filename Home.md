@@ -1,1 +1,3 @@
-Welcome to the nirvana wiki!
+
+
+- [Установка](http://github.com/alexismaster/nirvana/wiki/Установка)
